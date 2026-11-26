@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" fill="none">
+  <path d="M50 20 L75 75 L62 75 L56 60 L44 60 L38 75 L25 75 Z M50 35 L46 52 L54 52 Z" fill="#1A1A1A"/>
+  <path d="M85 20 L98 20 L98 55 C98 68 106 75 116 75 C126 75 134 68 134 55 L134 20 L147 20 L147 55 C147 75 134 87 116 87 C98 87 85 75 85 55 Z" fill="#1A1A1A"/>
+  <path d="M160 20 L188 20 C198 20 205 26 205 35 C205 43 199 48 191 50 L206 75 L192 75 L178 52 L173 52 L173 75 L160 75 Z M173 32 L173 42 L186 42 C190 42 193 39 193 37 C193 34 190 32 186 32 Z" fill="#1A1A1A"/>
+  <path d="M230 20 L255 75 L242 75 L236 60 L224 60 L218 75 L205 75 Z M230 35 L226 52 L234 52 Z" fill="#1A1A1A"/>
+  <circle cx="280" cy="48" r="7" fill="#D4AF37"/>
+  <text x="300" y="58" font-family="'Cormorant Garamond', serif" font-size="34" letter-spacing="4" fill="#1A1A1A">&amp; CO.</text>
+  <text x="50" y="94" font-family="'Montserrat', sans-serif" font-size="9" letter-spacing="9" fill="#D4AF37">BESPOKE FINE JEWELLERY</text>
+</svg>
