@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Sparkles, ChevronDown, Diamond, Shield, Award } from 'lucide-react';
 
-const menuStructure = [
+export const menuStructure = [
   { label: 'Home', path: '/' },
   { 
     label: 'Women', 

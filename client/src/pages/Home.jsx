@@ -12,10 +12,10 @@ export const Home = ({ mockProducts = [] }) => {
   const womenProducts = mockProducts.filter(p => p.gender === 'women').slice(0, 4);
 
   return (
-    <div className="min-h-screen bg-brand-cream space-y-20 pb-20">
+    <div className="min-h-screen bg-brand-cream space-y-12 sm:space-y-20 pb-14 sm:pb-20">
       
       {/* 1. HERO BANNER */}
-      <section className="relative h-[80vh] min-h-[550px] w-full bg-brand-dark overflow-hidden flex items-center">
+      <section className="relative min-h-[460px] sm:h-[80vh] sm:min-h-[550px] w-full bg-brand-dark overflow-hidden flex items-center py-12 sm:py-0">
         <div className="absolute inset-0 z-0">
           <img 
             src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1920&q=85" 
@@ -25,32 +25,32 @@ export const Home = ({ mockProducts = [] }) => {
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 text-white space-y-6">
-          <div className="inline-flex items-center gap-2 bg-brand-accent/20 border border-brand-accent/40 px-3.5 py-1 rounded-full text-brand-sand text-xs tracking-luxury uppercase backdrop-blur-sm">
-            <Sparkles className="w-3.5 h-3.5 text-brand-accent" />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 text-white space-y-4 sm:space-y-6">
+          <div className="inline-flex items-center gap-2 bg-brand-accent/20 border border-brand-accent/40 px-3 sm:px-3.5 py-1 rounded-full text-brand-sand text-[10px] sm:text-xs tracking-luxury uppercase backdrop-blur-sm">
+            <Sparkles className="w-3.5 h-3.5 text-brand-accent shrink-0" />
             <span>2026 Bespoke Master Collection</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-serif font-normal leading-tight max-w-2xl tracking-wide">
+          <h1 className="text-3xl sm:text-6xl lg:text-7xl font-serif font-normal leading-tight max-w-2xl tracking-wide">
             Heirloom Perfection. <br />
             <span className="italic font-light text-brand-sand/90">Crafted to Endure.</span>
           </h1>
 
-          <p className="text-sm sm:text-base text-brand-sand/80 font-light max-w-lg leading-relaxed">
+          <p className="text-xs sm:text-base text-brand-sand/80 font-light max-w-lg leading-relaxed">
             Pure 925 BIS Hallmarked Sterling Silver layered in 18K micron gold. Designed for everyday brilliance with our signature lifetime replating warranty.
           </p>
 
-          <div className="flex flex-wrap gap-4 pt-4">
+          <div className="flex flex-wrap gap-3 sm:gap-4 pt-2 sm:pt-4">
             <Link 
               to="/collections/all" 
-              className="bg-brand-accent hover:bg-brand-accentHover text-brand-dark px-8 py-3.5 text-xs font-semibold tracking-luxury uppercase transition-all shadow-xl rounded-sm flex items-center gap-2"
+              className="bg-brand-accent hover:bg-brand-accentHover text-brand-dark px-6 sm:px-8 py-3 sm:py-3.5 text-[11px] sm:text-xs font-semibold tracking-luxury uppercase transition-all shadow-xl rounded-sm flex items-center gap-2"
             >
               <span>Explore Collection</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link 
               to="/customize" 
-              className="bg-white/10 hover:bg-white/20 text-white border border-white/40 px-8 py-3.5 text-xs font-semibold tracking-luxury uppercase backdrop-blur-md transition-all rounded-sm"
+              className="bg-white/10 hover:bg-white/20 text-white border border-white/40 px-6 sm:px-8 py-3 sm:py-3.5 text-[11px] sm:text-xs font-semibold tracking-luxury uppercase backdrop-blur-md transition-all rounded-sm"
             >
               Custom Bespoke
             </Link>
@@ -75,7 +75,7 @@ export const Home = ({ mockProducts = [] }) => {
             <Link 
               key={idx} 
               to={cat.link}
-              className="group relative h-80 rounded overflow-hidden shadow-sm hover:shadow-lg transition-all"
+              className="group relative h-56 sm:h-72 lg:h-80 rounded overflow-hidden shadow-sm hover:shadow-lg transition-all"
             >
               <img 
                 src={cat.image} 
@@ -97,12 +97,12 @@ export const Home = ({ mockProducts = [] }) => {
 
       {/* 3. TOP SELLING SHOWCASE */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-end justify-between mb-8 border-b border-brand-border pb-4">
+        <div className="flex items-end justify-between gap-3 mb-8 border-b border-brand-border pb-4">
           <div>
             <span className="text-[11px] uppercase tracking-widest text-brand-accent font-semibold">Connoisseur Favorites</span>
             <h2 className="text-2xl sm:text-3xl font-serif text-brand-dark mt-1">Top Selling Heirlooms</h2>
           </div>
-          <Link to="/collections/top-sellers" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline">
+          <Link to="/collections/top-sellers" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline shrink-0">
             View All ({mockProducts.length}) →
           </Link>
         </div>
@@ -148,12 +148,12 @@ export const Home = ({ mockProducts = [] }) => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Women */}
         <div>
-          <div className="flex items-end justify-between mb-6">
+          <div className="flex items-end justify-between gap-3 mb-6">
             <div>
               <span className="text-[11px] uppercase tracking-widest text-brand-accent font-semibold">Grace & Radiance</span>
               <h2 className="text-2xl font-serif text-brand-dark">The Women's Collection</h2>
             </div>
-            <Link to="/collections/women" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline">
+            <Link to="/collections/women" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline shrink-0">
               Explore Women →
             </Link>
           </div>
@@ -166,12 +166,12 @@ export const Home = ({ mockProducts = [] }) => {
 
         {/* Men */}
         <div>
-          <div className="flex items-end justify-between mb-6">
+          <div className="flex items-end justify-between gap-3 mb-6">
             <div>
               <span className="text-[11px] uppercase tracking-widest text-brand-accent font-semibold">Substance & Presence</span>
               <h2 className="text-2xl font-serif text-brand-dark">The Men's Sovereign Series</h2>
             </div>
-            <Link to="/collections/men" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline">
+            <Link to="/collections/men" className="text-xs font-semibold text-brand-accent uppercase tracking-luxury hover:underline shrink-0">
               Explore Men →
             </Link>
           </div>

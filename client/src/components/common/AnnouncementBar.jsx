@@ -26,8 +26,8 @@ export const AnnouncementBar = () => {
           <span>BIS HALLMARKED 925 SILVER</span>
         </div>
 
-        <div className="w-full md:w-auto text-center overflow-hidden h-5 flex items-center justify-center">
-          <p className="animate-fade-in transition-all duration-300 font-light flex items-center justify-center gap-1.5">
+        <div className="w-full md:w-auto text-center min-h-[20px] flex items-center justify-center">
+          <p className="animate-fade-in transition-all duration-300 font-light leading-snug flex items-center justify-center gap-1.5">
             {defaultOffers[currentIdx].text}
           </p>
         </div>

@@ -10,7 +10,7 @@ export const FloatingWhatsApp = ({ phoneNumber = "919876543210" }) => {
   return (
     <button
       onClick={handleClick}
-      className="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-3.5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 bg-[#25D366] text-white p-3 sm:p-3.5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group"
       aria-label="Chat on WhatsApp"
       title="Ask Jewellery Specialist on WhatsApp"
     >
